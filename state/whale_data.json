@@ -1,167 +1,177 @@
 {
-  "timestamp": "2026-12-21T22:51:24.768783+00:00",
+  "timestamp": "2026-12-22T08:48:55.656001+00:00",
   "total_wallets_scanned": 500,
-  "total_wallets_tracked": 8889,
-  "active_wallets": 132,
-  "total_positions": 1096,
-  "total_notional_usd": 108101252.01,
-  "total_unrealized_pnl": 4529172.53,
-  "long_pct": 54.29,
-  "short_pct": 45.71,
-  "long_notional": 58692716.13,
-  "short_notional": 49408535.88,
+  "total_wallets_tracked": 8931,
+  "active_wallets": 128,
+  "total_positions": 1104,
+  "total_notional_usd": 111241787.32,
+  "total_unrealized_pnl": 4549309.87,
+  "long_pct": 56.89,
+  "short_pct": 43.11,
+  "long_notional": 63282035.68,
+  "short_notional": 47959751.64,
   "top_positions": [
     {
       "coin": "HYPE",
       "direction": "SHORT",
       "notional": 11967238.39,
-      "pnl": 2280811.58,
+      "pnl": 2401017.56,
       "address": "0x03ef8f73..."
     },
     {
       "coin": "ETH",
       "direction": "LONG",
       "notional": 11297806.01,
-      "pnl": 606631.37,
+      "pnl": 448213.9,
       "address": "0x0c4a3a7a..."
     },
     {
       "coin": "BTC",
       "direction": "LONG",
       "notional": 10705172.51,
-      "pnl": -102280.51,
+      "pnl": -18167.82,
       "address": "0x01535410..."
     },
     {
       "coin": "ETH",
       "direction": "LONG",
-      "notional": 7331747.18,
-      "pnl": 66733.88,
+      "notional": 10401255.24,
+      "pnl": 9789.1,
       "address": "0x0622a219..."
     },
     {
       "coin": "BTC",
       "direction": "LONG",
       "notional": 4638370.0,
-      "pnl": -126877.31,
+      "pnl": -89677.31,
       "address": "0x0871deb3..."
+    },
+    {
+      "coin": "BTC",
+      "direction": "SHORT",
+      "notional": 2565613.75,
+      "pnl": 30793.67,
+      "address": "0x0c1fd4fe..."
     },
     {
       "coin": "ETH",
       "direction": "SHORT",
       "notional": 2037002.54,
-      "pnl": 538309.82,
+      "pnl": 558254.86,
       "address": "0x001a1a5e..."
     },
     {
-      "coin": "BTC",
-      "direction": "SHORT",
-      "notional": 2022956.38,
-      "pnl": 45364.06,
-      "address": "0x0c1fd4fe..."
-    },
-    {
-      "coin": "BTC",
-      "direction": "SHORT",
-      "notional": 1473385.41,
-      "pnl": -6319.59,
-      "address": "0x09bc1cf4..."
+      "coin": "ZEC",
+      "direction": "LONG",
+      "notional": 1882657.6,
+      "pnl": -84358.57,
+      "address": "0x0c4a3a7a..."
     },
     {
       "coin": "ETH",
       "direction": "LONG",
-      "notional": 1339947.12,
-      "pnl": -171278.18,
+      "notional": 1360421.22,
+      "pnl": -184088.67,
+      "address": "0x07fd993f..."
+    },
+    {
+      "coin": "XMR",
+      "direction": "LONG",
+      "notional": 1316137.31,
+      "pnl": -38492.57,
       "address": "0x07fd993f..."
     },
     {
       "coin": "ETH",
       "direction": "LONG",
       "notional": 1299877.36,
-      "pnl": -150609.85,
+      "pnl": -165436.2,
       "address": "0x023a3d05..."
     },
     {
       "coin": "ETH",
       "direction": "SHORT",
       "notional": 1298544.28,
-      "pnl": 91041.43,
+      "pnl": 107028.96,
       "address": "0x0c7aafb0..."
     },
     {
       "coin": "BTC",
       "direction": "SHORT",
-      "notional": 1297286.6,
-      "pnl": 1305.95,
-      "address": "0x0a97692d..."
-    },
-    {
-      "coin": "XMR",
-      "direction": "LONG",
-      "notional": 1276210.33,
-      "pnl": -10244.27,
-      "address": "0x07fd993f..."
-    },
-    {
-      "coin": "ZEC",
-      "direction": "LONG",
-      "notional": 1161800.78,
-      "pnl": -61013.76,
-      "address": "0x0c4a3a7a..."
+      "notional": 1191601.3,
+      "pnl": 5523.45,
+      "address": "0x020bbb92..."
     },
     {
       "coin": "BTC",
       "direction": "SHORT",
-      "notional": 1152493.62,
-      "pnl": 130943.57,
+      "notional": 1144080.45,
+      "pnl": 111204.67,
       "address": "0x023a3d05..."
     },
     {
       "coin": "BTC",
       "direction": "SHORT",
-      "notional": 1151627.34,
-      "pnl": 5100.41,
-      "address": "0x020bbb92..."
+      "notional": 1066379.53,
+      "pnl": -1602.55,
+      "address": "0x0a97692d..."
     },
     {
       "coin": "NEAR",
       "direction": "SHORT",
-      "notional": 988205.2,
-      "pnl": 283614.1,
+      "notional": 983033.97,
+      "pnl": 307011.93,
       "address": "0x0c1fd4fe..."
-    },
-    {
-      "coin": "SOL",
-      "direction": "SHORT",
-      "notional": 982144.95,
-      "pnl": 5600.34,
-      "address": "0x0a06ec67..."
     },
     {
       "coin": "AAVE",
       "direction": "LONG",
-      "notional": 913105.46,
-      "pnl": -51101.95,
+      "notional": 903600.73,
+      "pnl": -49212.0,
       "address": "0x07fd993f..."
+    },
+    {
+      "coin": "SOL",
+      "direction": "SHORT",
+      "notional": 891345.91,
+      "pnl": 14626.62,
+      "address": "0x0a06ec67..."
     },
     {
       "coin": "HYPE",
       "direction": "SHORT",
       "notional": 890098.5,
-      "pnl": -90613.62,
+      "pnl": -76846.62,
       "address": "0x0087188d..."
+    },
+    {
+      "coin": "BNB",
+      "direction": "LONG",
+      "notional": 865688.64,
+      "pnl": -181434.1,
+      "address": "0x07fd993f..."
     }
   ],
   "divergence_signals": [
     {
       "coin": "ETH",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.857,
-      "short_ratio": 0.143,
-      "whale_count": 38,
-      "total_notional": 26739931.08,
-      "long_notional": 22917098.84,
-      "short_notional": 3822832.24
+      "long_ratio": 0.872,
+      "short_ratio": 0.128,
+      "whale_count": 41,
+      "total_notional": 29921289.71,
+      "long_notional": 26096622.48,
+      "short_notional": 3824667.22
+    },
+    {
+      "coin": "BTC",
+      "signal": "BULLISH_DIVERGENCE",
+      "long_ratio": 0.72,
+      "short_ratio": 0.28,
+      "whale_count": 76,
+      "total_notional": 26783720.81,
+      "long_notional": 19285387.33,
+      "short_notional": 7498333.48
     },
     {
       "coin": "XMR",
@@ -169,59 +179,59 @@
       "long_ratio": 1.0,
       "short_ratio": 0.0,
       "whale_count": 8,
-      "total_notional": 1854660.19,
-      "long_notional": 1854360.65,
-      "short_notional": 299.54
+      "total_notional": 1894832.06,
+      "long_notional": 1894229.12,
+      "short_notional": 602.94
     },
     {
       "coin": "AAVE",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.717,
-      "short_ratio": 0.283,
+      "long_ratio": 0.709,
+      "short_ratio": 0.291,
       "whale_count": 11,
-      "total_notional": 1392510.86,
-      "long_notional": 998300.48,
-      "short_notional": 394210.37
+      "total_notional": 1358125.37,
+      "long_notional": 963021.75,
+      "short_notional": 395103.62
     },
     {
       "coin": "BNB",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.961,
-      "short_ratio": 0.039,
-      "whale_count": 10,
-      "total_notional": 1152735.86,
-      "long_notional": 1108306.22,
-      "short_notional": 44429.64
-    },
-    {
-      "coin": "PENDLE",
-      "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.939,
-      "short_ratio": 0.061,
-      "whale_count": 7,
-      "total_notional": 759939.7,
-      "long_notional": 713517.48,
-      "short_notional": 46422.22
+      "long_ratio": 0.97,
+      "short_ratio": 0.03,
+      "whale_count": 9,
+      "total_notional": 1140673.29,
+      "long_notional": 1106370.45,
+      "short_notional": 34302.83
     },
     {
       "coin": "LDO",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.891,
-      "short_ratio": 0.109,
+      "long_ratio": 0.893,
+      "short_ratio": 0.107,
       "whale_count": 7,
-      "total_notional": 757086.33,
-      "long_notional": 674595.22,
-      "short_notional": 82491.11
+      "total_notional": 783752.32,
+      "long_notional": 699842.86,
+      "short_notional": 83909.45
     },
     {
       "coin": "POL",
       "signal": "BULLISH_DIVERGENCE",
       "long_ratio": 0.992,
       "short_ratio": 0.008,
-      "whale_count": 4,
-      "total_notional": 743490.76,
-      "long_notional": 737831.17,
-      "short_notional": 5659.59
+      "whale_count": 5,
+      "total_notional": 752951.25,
+      "long_notional": 747165.15,
+      "short_notional": 5786.1
+    },
+    {
+      "coin": "PENDLE",
+      "signal": "BULLISH_DIVERGENCE",
+      "long_ratio": 0.938,
+      "short_ratio": 0.062,
+      "whale_count": 7,
+      "total_notional": 749955.34,
+      "long_notional": 703533.12,
+      "short_notional": 46422.22
     },
     {
       "coin": "XLM",
@@ -229,19 +239,9 @@
       "long_ratio": 0.999,
       "short_ratio": 0.001,
       "whale_count": 6,
-      "total_notional": 422344.55,
-      "long_notional": 422090.02,
+      "total_notional": 423428.11,
+      "long_notional": 423173.59,
       "short_notional": 254.52
-    },
-    {
-      "coin": "FARTCOIN",
-      "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.929,
-      "short_ratio": 0.071,
-      "whale_count": 10,
-      "total_notional": 407955.91,
-      "long_notional": 379039.96,
-      "short_notional": 28915.95
     },
     {
       "coin": "PURR",
@@ -249,79 +249,109 @@
       "long_ratio": 1.0,
       "short_ratio": 0.0,
       "whale_count": 3,
-      "total_notional": 382279.29,
-      "long_notional": 382213.74,
-      "short_notional": 65.55
+      "total_notional": 378426.94,
+      "long_notional": 378396.75,
+      "short_notional": 30.19
+    },
+    {
+      "coin": "FARTCOIN",
+      "signal": "BULLISH_DIVERGENCE",
+      "long_ratio": 0.923,
+      "short_ratio": 0.077,
+      "whale_count": 10,
+      "total_notional": 377786.73,
+      "long_notional": 348571.02,
+      "short_notional": 29215.71
     },
     {
       "coin": "ARB",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.913,
-      "short_ratio": 0.087,
+      "long_ratio": 0.928,
+      "short_ratio": 0.072,
       "whale_count": 9,
-      "total_notional": 278998.43,
-      "long_notional": 254622.53,
-      "short_notional": 24375.9
+      "total_notional": 274856.89,
+      "long_notional": 255142.04,
+      "short_notional": 19714.85
     },
     {
       "coin": "ADA",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.987,
-      "short_ratio": 0.013,
+      "long_ratio": 0.986,
+      "short_ratio": 0.014,
       "whale_count": 6,
-      "total_notional": 214855.23,
-      "long_notional": 212132.17,
-      "short_notional": 2723.06
+      "total_notional": 214757.12,
+      "long_notional": 211686.9,
+      "short_notional": 3070.22
     },
     {
       "coin": "ALGO",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.98,
-      "short_ratio": 0.02,
+      "long_ratio": 0.987,
+      "short_ratio": 0.013,
       "whale_count": 5,
-      "total_notional": 209103.17,
-      "long_notional": 204826.7,
-      "short_notional": 4276.46
+      "total_notional": 211077.43,
+      "long_notional": 208302.76,
+      "short_notional": 2774.67
     },
     {
       "coin": "ZK",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.93,
-      "short_ratio": 0.07,
-      "whale_count": 5,
-      "total_notional": 151891.39,
-      "long_notional": 141303.42,
-      "short_notional": 10587.96
+      "long_ratio": 0.932,
+      "short_ratio": 0.068,
+      "whale_count": 4,
+      "total_notional": 150987.01,
+      "long_notional": 140710.62,
+      "short_notional": 10276.39
+    },
+    {
+      "coin": "USELESS",
+      "signal": "BULLISH_DIVERGENCE",
+      "long_ratio": 0.895,
+      "short_ratio": 0.105,
+      "whale_count": 8,
+      "total_notional": 51386.17,
+      "long_notional": 45976.28,
+      "short_notional": 5409.88
     },
     {
       "coin": "kFLOKI",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.72,
-      "short_ratio": 0.28,
+      "long_ratio": 0.736,
+      "short_ratio": 0.264,
       "whale_count": 5,
-      "total_notional": 42645.51,
-      "long_notional": 30702.74,
-      "short_notional": 11942.77
+      "total_notional": 45119.06,
+      "long_notional": 33195.36,
+      "short_notional": 11923.7
+    },
+    {
+      "coin": "INIT",
+      "signal": "BULLISH_DIVERGENCE",
+      "long_ratio": 0.914,
+      "short_ratio": 0.086,
+      "whale_count": 7,
+      "total_notional": 35639.46,
+      "long_notional": 32563.83,
+      "short_notional": 3075.63
     },
     {
       "coin": "AVNT",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.821,
-      "short_ratio": 0.179,
+      "long_ratio": 0.823,
+      "short_ratio": 0.177,
       "whale_count": 5,
-      "total_notional": 29824.65,
+      "total_notional": 29732.43,
       "long_notional": 24477.14,
-      "short_notional": 5347.51
+      "short_notional": 5255.29
     },
     {
       "coin": "AIXBT",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.996,
-      "short_ratio": 0.004,
+      "long_ratio": 0.949,
+      "short_ratio": 0.051,
       "whale_count": 3,
-      "total_notional": 25726.52,
-      "long_notional": 25627.76,
-      "short_notional": 98.77
+      "total_notional": 27106.68,
+      "long_notional": 25732.8,
+      "short_notional": 1373.88
     },
     {
       "coin": "LAYER",
@@ -339,9 +369,9 @@
       "long_ratio": 1.0,
       "short_ratio": 0.0,
       "whale_count": 4,
-      "total_notional": 24407.14,
-      "long_notional": 24401.22,
-      "short_notional": 5.92
+      "total_notional": 24021.04,
+      "long_notional": 24014.4,
+      "short_notional": 6.64
     },
     {
       "coin": "MERL",
@@ -364,33 +394,43 @@
       "short_notional": 0
     },
     {
+      "coin": "FET",
+      "signal": "BULLISH_DIVERGENCE",
+      "long_ratio": 0.786,
+      "short_ratio": 0.214,
+      "whale_count": 6,
+      "total_notional": 23062.6,
+      "long_notional": 18118.18,
+      "short_notional": 4944.42
+    },
+    {
       "coin": "NOT",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.946,
-      "short_ratio": 0.054,
+      "long_ratio": 0.949,
+      "short_ratio": 0.051,
       "whale_count": 4,
-      "total_notional": 21699.78,
+      "total_notional": 21641.97,
       "long_notional": 20531.86,
-      "short_notional": 1167.92
+      "short_notional": 1110.11
     },
     {
       "coin": "SKY",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.805,
-      "short_ratio": 0.195,
-      "whale_count": 4,
-      "total_notional": 19477.82,
-      "long_notional": 15680.52,
-      "short_notional": 3797.3
+      "long_ratio": 0.836,
+      "short_ratio": 0.164,
+      "whale_count": 5,
+      "total_notional": 18764.8,
+      "long_notional": 15690.53,
+      "short_notional": 3074.27
     },
     {
       "coin": "CHIP",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.824,
-      "short_ratio": 0.176,
+      "long_ratio": 0.82,
+      "short_ratio": 0.18,
       "whale_count": 5,
-      "total_notional": 19107.98,
-      "long_notional": 15750.12,
+      "total_notional": 18643.69,
+      "long_notional": 15285.84,
       "short_notional": 3357.86
     },
     {
@@ -399,39 +439,49 @@
       "long_ratio": 1.0,
       "short_ratio": 0.0,
       "whale_count": 3,
-      "total_notional": 17678.62,
-      "long_notional": 17678.62,
+      "total_notional": 17940.98,
+      "long_notional": 17940.98,
       "short_notional": 0
-    },
-    {
-      "coin": "MNT",
-      "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.813,
-      "short_ratio": 0.187,
-      "whale_count": 3,
-      "total_notional": 16826.47,
-      "long_notional": 13683.11,
-      "short_notional": 3143.36
     },
     {
       "coin": "KAITO",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.796,
-      "short_ratio": 0.204,
-      "whale_count": 5,
-      "total_notional": 15902.03,
+      "long_ratio": 0.773,
+      "short_ratio": 0.227,
+      "whale_count": 6,
+      "total_notional": 16364.39,
       "long_notional": 12654.9,
-      "short_notional": 3247.13
+      "short_notional": 3709.49
+    },
+    {
+      "coin": "MNT",
+      "signal": "BULLISH_DIVERGENCE",
+      "long_ratio": 0.906,
+      "short_ratio": 0.094,
+      "whale_count": 3,
+      "total_notional": 15109.98,
+      "long_notional": 13683.11,
+      "short_notional": 1426.87
     },
     {
       "coin": "BIO",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.772,
-      "short_ratio": 0.228,
+      "long_ratio": 0.765,
+      "short_ratio": 0.235,
       "whale_count": 5,
-      "total_notional": 15334.54,
-      "long_notional": 11833.17,
-      "short_notional": 3501.36
+      "total_notional": 14893.52,
+      "long_notional": 11392.35,
+      "short_notional": 3501.17
+    },
+    {
+      "coin": "GRAM",
+      "signal": "BULLISH_DIVERGENCE",
+      "long_ratio": 0.919,
+      "short_ratio": 0.081,
+      "whale_count": 5,
+      "total_notional": 13092.49,
+      "long_notional": 12030.67,
+      "short_notional": 1061.82
     },
     {
       "coin": "BSV",
@@ -439,8 +489,8 @@
       "long_ratio": 1.0,
       "short_ratio": 0.0,
       "whale_count": 3,
-      "total_notional": 12687.31,
-      "long_notional": 12687.31,
+      "total_notional": 12808.74,
+      "long_notional": 12808.74,
       "short_notional": 0
     },
     {
@@ -449,39 +499,29 @@
       "long_ratio": 0.992,
       "short_ratio": 0.008,
       "whale_count": 3,
-      "total_notional": 12182.9,
-      "long_notional": 12088.17,
+      "total_notional": 12152.64,
+      "long_notional": 12057.91,
       "short_notional": 94.73
     },
     {
       "coin": "FOGO",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.952,
-      "short_ratio": 0.048,
+      "long_ratio": 0.975,
+      "short_ratio": 0.025,
       "whale_count": 3,
-      "total_notional": 11994.08,
-      "long_notional": 11418.35,
-      "short_notional": 575.73
-    },
-    {
-      "coin": "GRAM",
-      "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.901,
-      "short_ratio": 0.099,
-      "whale_count": 5,
-      "total_notional": 11668.37,
-      "long_notional": 10517.75,
-      "short_notional": 1150.62
+      "total_notional": 11864.2,
+      "long_notional": 11568.12,
+      "short_notional": 296.08
     },
     {
       "coin": "SOPH",
       "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.887,
-      "short_ratio": 0.113,
+      "long_ratio": 0.963,
+      "short_ratio": 0.037,
       "whale_count": 5,
-      "total_notional": 4639.05,
+      "total_notional": 4271.15,
       "long_notional": 4113.24,
-      "short_notional": 525.81
+      "short_notional": 157.91
     },
     {
       "coin": "SKR",
@@ -494,6 +534,16 @@
       "short_notional": 278.3
     },
     {
+      "coin": "ACE",
+      "signal": "BULLISH_DIVERGENCE",
+      "long_ratio": 0.963,
+      "short_ratio": 0.037,
+      "whale_count": 3,
+      "total_notional": 2314.92,
+      "long_notional": 2229.42,
+      "short_notional": 85.51
+    },
+    {
       "coin": "ORDI",
       "signal": "BULLISH_DIVERGENCE",
       "long_ratio": 0.972,
@@ -504,34 +554,24 @@
       "short_notional": 65.18
     },
     {
-      "coin": "ACE",
-      "signal": "BULLISH_DIVERGENCE",
-      "long_ratio": 0.953,
-      "short_ratio": 0.047,
-      "whale_count": 3,
-      "total_notional": 1826.84,
-      "long_notional": 1741.33,
-      "short_notional": 85.51
-    },
-    {
       "coin": "HYPE",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.167,
-      "short_ratio": 0.833,
-      "whale_count": 39,
-      "total_notional": 17099188.39,
-      "long_notional": 2857424.59,
-      "short_notional": 14241763.8
+      "long_ratio": 0.177,
+      "short_ratio": 0.823,
+      "whale_count": 43,
+      "total_notional": 17337644.5,
+      "long_notional": 3069065.01,
+      "short_notional": 14268579.49
     },
     {
       "coin": "SOL",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.131,
-      "short_ratio": 0.869,
-      "whale_count": 23,
-      "total_notional": 3892963.35,
-      "long_notional": 510120.1,
-      "short_notional": 3382843.26
+      "long_ratio": 0.178,
+      "short_ratio": 0.822,
+      "whale_count": 25,
+      "total_notional": 4031116.42,
+      "long_notional": 717631.19,
+      "short_notional": 3313485.23
     },
     {
       "coin": "PUMP",
@@ -539,29 +579,29 @@
       "long_ratio": 0.134,
       "short_ratio": 0.866,
       "whale_count": 14,
-      "total_notional": 1820845.52,
-      "long_notional": 244200.29,
-      "short_notional": 1576645.23
+      "total_notional": 1822560.02,
+      "long_notional": 244543.92,
+      "short_notional": 1578016.1
     },
     {
       "coin": "NEAR",
       "signal": "BEARISH_DIVERGENCE",
       "long_ratio": 0.091,
       "short_ratio": 0.909,
-      "whale_count": 15,
-      "total_notional": 1405863.79,
-      "long_notional": 127411.02,
-      "short_notional": 1278452.77
+      "whale_count": 13,
+      "total_notional": 1399180.66,
+      "long_notional": 127839.39,
+      "short_notional": 1271341.27
     },
     {
       "coin": "WLD",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.005,
-      "short_ratio": 0.995,
+      "long_ratio": 0.009,
+      "short_ratio": 0.991,
       "whale_count": 13,
-      "total_notional": 862836.67,
-      "long_notional": 4005.61,
-      "short_notional": 858831.06
+      "total_notional": 869418.59,
+      "long_notional": 7394.62,
+      "short_notional": 862023.97
     },
     {
       "coin": "MON",
@@ -569,29 +609,29 @@
       "long_ratio": 0.058,
       "short_ratio": 0.942,
       "whale_count": 11,
-      "total_notional": 782805.99,
+      "total_notional": 780935.33,
       "long_notional": 45067.15,
-      "short_notional": 737738.84
+      "short_notional": 735868.18
     },
     {
       "coin": "ENA",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.116,
-      "short_ratio": 0.884,
+      "long_ratio": 0.113,
+      "short_ratio": 0.887,
       "whale_count": 15,
-      "total_notional": 724807.22,
-      "long_notional": 84093.71,
-      "short_notional": 640713.51
+      "total_notional": 699849.35,
+      "long_notional": 79133.7,
+      "short_notional": 620715.65
     },
     {
       "coin": "ZRO",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.215,
-      "short_ratio": 0.785,
+      "long_ratio": 0.217,
+      "short_ratio": 0.783,
       "whale_count": 12,
-      "total_notional": 701263.88,
-      "long_notional": 151121.52,
-      "short_notional": 550142.37
+      "total_notional": 697492.83,
+      "long_notional": 151403.41,
+      "short_notional": 546089.42
     },
     {
       "coin": "CASHCAT",
@@ -599,89 +639,69 @@
       "long_ratio": 0.006,
       "short_ratio": 0.994,
       "whale_count": 6,
-      "total_notional": 541691.64,
+      "total_notional": 541232.12,
       "long_notional": 3251.37,
-      "short_notional": 538440.26
+      "short_notional": 537980.75
     },
     {
       "coin": "TAO",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.047,
-      "short_ratio": 0.953,
-      "whale_count": 10,
-      "total_notional": 475331.19,
-      "long_notional": 22119.65,
-      "short_notional": 453211.53
+      "long_ratio": 0.07,
+      "short_ratio": 0.93,
+      "whale_count": 11,
+      "total_notional": 489860.09,
+      "long_notional": 34172.13,
+      "short_notional": 455687.96
     },
     {
       "coin": "SUI",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.143,
-      "short_ratio": 0.857,
+      "long_ratio": 0.142,
+      "short_ratio": 0.858,
       "whale_count": 10,
-      "total_notional": 435201.4,
-      "long_notional": 62419.24,
-      "short_notional": 372782.16
+      "total_notional": 429934.65,
+      "long_notional": 60910.61,
+      "short_notional": 369024.04
     },
     {
       "coin": "XPL",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.038,
-      "short_ratio": 0.962,
+      "long_ratio": 0.037,
+      "short_ratio": 0.963,
       "whale_count": 10,
-      "total_notional": 403759.59,
-      "long_notional": 15208.77,
-      "short_notional": 388550.83
-    },
-    {
-      "coin": "ONDO",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.034,
-      "short_ratio": 0.966,
-      "whale_count": 12,
-      "total_notional": 371530.48,
-      "long_notional": 12527.51,
-      "short_notional": 359002.97
-    },
-    {
-      "coin": "WLFI",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.024,
-      "short_ratio": 0.976,
-      "whale_count": 8,
-      "total_notional": 369959.39,
-      "long_notional": 8860.86,
-      "short_notional": 361098.53
+      "total_notional": 396803.4,
+      "long_notional": 14646.12,
+      "short_notional": 382157.28
     },
     {
       "coin": "LIT",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.156,
-      "short_ratio": 0.844,
+      "long_ratio": 0.155,
+      "short_ratio": 0.845,
       "whale_count": 10,
-      "total_notional": 338558.01,
-      "long_notional": 52750.93,
-      "short_notional": 285807.08
+      "total_notional": 339250.34,
+      "long_notional": 52611.47,
+      "short_notional": 286638.87
     },
     {
       "coin": "AVAX",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.09,
-      "short_ratio": 0.91,
+      "long_ratio": 0.087,
+      "short_ratio": 0.913,
       "whale_count": 7,
-      "total_notional": 328849.23,
-      "long_notional": 29676.89,
-      "short_notional": 299172.34
+      "total_notional": 325375.87,
+      "long_notional": 28336.21,
+      "short_notional": 297039.65
     },
     {
       "coin": "XRP",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.026,
-      "short_ratio": 0.974,
-      "whale_count": 11,
-      "total_notional": 313259.75,
-      "long_notional": 7999.52,
-      "short_notional": 305260.23
+      "long_ratio": 0.039,
+      "short_ratio": 0.961,
+      "whale_count": 12,
+      "total_notional": 298890.18,
+      "long_notional": 11732.79,
+      "short_notional": 287157.4
     },
     {
       "coin": "MINA",
@@ -689,59 +709,59 @@
       "long_ratio": 0.001,
       "short_ratio": 0.999,
       "whale_count": 4,
-      "total_notional": 291884.31,
+      "total_notional": 289069.03,
       "long_notional": 166.79,
-      "short_notional": 291717.52
+      "short_notional": 288902.24
     },
     {
       "coin": "EIGEN",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.036,
-      "short_ratio": 0.964,
+      "long_ratio": 0.033,
+      "short_ratio": 0.967,
       "whale_count": 6,
-      "total_notional": 290958.99,
-      "long_notional": 10543.25,
-      "short_notional": 280415.74
+      "total_notional": 282441.9,
+      "long_notional": 9456.82,
+      "short_notional": 272985.08
     },
     {
       "coin": "ATOM",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.127,
-      "short_ratio": 0.873,
+      "long_ratio": 0.13,
+      "short_ratio": 0.87,
       "whale_count": 5,
-      "total_notional": 273556.7,
+      "total_notional": 267958.75,
       "long_notional": 34744.66,
-      "short_notional": 238812.04
+      "short_notional": 233214.09
     },
     {
       "coin": "TRUMP",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.055,
-      "short_ratio": 0.945,
+      "long_ratio": 0.049,
+      "short_ratio": 0.951,
       "whale_count": 7,
-      "total_notional": 250278.57,
-      "long_notional": 13790.69,
-      "short_notional": 236487.87
+      "total_notional": 239606.6,
+      "long_notional": 11840.25,
+      "short_notional": 227766.35
     },
     {
       "coin": "LTC",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.072,
-      "short_ratio": 0.928,
+      "long_ratio": 0.077,
+      "short_ratio": 0.923,
       "whale_count": 10,
-      "total_notional": 249347.18,
+      "total_notional": 235097.04,
       "long_notional": 18017.61,
-      "short_notional": 231329.57
+      "short_notional": 217079.42
     },
     {
       "coin": "BCH",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.057,
-      "short_ratio": 0.943,
+      "long_ratio": 0.055,
+      "short_ratio": 0.945,
       "whale_count": 7,
-      "total_notional": 233046.43,
-      "long_notional": 13176.16,
-      "short_notional": 219870.27
+      "total_notional": 235032.76,
+      "long_notional": 12957.87,
+      "short_notional": 222074.89
     },
     {
       "coin": "BERA",
@@ -749,19 +769,19 @@
       "long_ratio": 0.001,
       "short_ratio": 0.999,
       "whale_count": 6,
-      "total_notional": 220070.83,
+      "total_notional": 220161.26,
       "long_notional": 141.13,
-      "short_notional": 219929.7
+      "short_notional": 220020.13
     },
     {
       "coin": "ETHFI",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.16,
-      "short_ratio": 0.84,
+      "long_ratio": 0.167,
+      "short_ratio": 0.833,
       "whale_count": 9,
-      "total_notional": 205314.53,
-      "long_notional": 32929.17,
-      "short_notional": 172385.36
+      "total_notional": 202193.6,
+      "long_notional": 33757.48,
+      "short_notional": 168436.11
     },
     {
       "coin": "OP",
@@ -769,9 +789,9 @@
       "long_ratio": 0.011,
       "short_ratio": 0.989,
       "whale_count": 6,
-      "total_notional": 200743.14,
+      "total_notional": 199648.08,
       "long_notional": 2114.15,
-      "short_notional": 198628.99
+      "short_notional": 197533.93
     },
     {
       "coin": "MELANIA",
@@ -786,22 +806,22 @@
     {
       "coin": "FIL",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.024,
-      "short_ratio": 0.976,
+      "long_ratio": 0.029,
+      "short_ratio": 0.971,
       "whale_count": 8,
-      "total_notional": 197409.43,
-      "long_notional": 4640.57,
-      "short_notional": 192768.86
+      "total_notional": 193820.91,
+      "long_notional": 5655.97,
+      "short_notional": 188164.94
     },
     {
       "coin": "SEI",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.002,
-      "short_ratio": 0.998,
+      "long_ratio": 0.004,
+      "short_ratio": 0.996,
       "whale_count": 6,
-      "total_notional": 184887.46,
-      "long_notional": 411.76,
-      "short_notional": 184475.7
+      "total_notional": 184624.21,
+      "long_notional": 785.17,
+      "short_notional": 183839.04
     },
     {
       "coin": "ALT",
@@ -809,19 +829,19 @@
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 3,
-      "total_notional": 184752.21,
+      "total_notional": 182907.42,
       "long_notional": 47.04,
-      "short_notional": 184705.17
+      "short_notional": 182860.37
     },
     {
       "coin": "MORPHO",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.249,
-      "short_ratio": 0.751,
+      "long_ratio": 0.257,
+      "short_ratio": 0.743,
       "whale_count": 5,
-      "total_notional": 182169.19,
-      "long_notional": 45391.85,
-      "short_notional": 136777.34
+      "total_notional": 176300.97,
+      "long_notional": 45283.05,
+      "short_notional": 131017.91
     },
     {
       "coin": "W",
@@ -829,29 +849,39 @@
       "long_ratio": 0.002,
       "short_ratio": 0.998,
       "whale_count": 6,
-      "total_notional": 175394.85,
-      "long_notional": 337.51,
+      "total_notional": 175338.5,
+      "long_notional": 281.16,
       "short_notional": 175057.34
-    },
-    {
-      "coin": "TIA",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.027,
-      "short_ratio": 0.973,
-      "whale_count": 5,
-      "total_notional": 171721.87,
-      "long_notional": 4561.38,
-      "short_notional": 167160.49
     },
     {
       "coin": "STRK",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.002,
-      "short_ratio": 0.998,
+      "long_ratio": 0.001,
+      "short_ratio": 0.999,
       "whale_count": 7,
-      "total_notional": 168647.25,
-      "long_notional": 414.8,
-      "short_notional": 168232.45
+      "total_notional": 172800.53,
+      "long_notional": 147.2,
+      "short_notional": 172653.33
+    },
+    {
+      "coin": "TIA",
+      "signal": "BEARISH_DIVERGENCE",
+      "long_ratio": 0.035,
+      "short_ratio": 0.965,
+      "whale_count": 6,
+      "total_notional": 169776.67,
+      "long_notional": 5857.99,
+      "short_notional": 163918.68
+    },
+    {
+      "coin": "ONDO",
+      "signal": "BEARISH_DIVERGENCE",
+      "long_ratio": 0.059,
+      "short_ratio": 0.941,
+      "whale_count": 8,
+      "total_notional": 153001.11,
+      "long_notional": 8997.91,
+      "short_notional": 144003.2
     },
     {
       "coin": "APE",
@@ -859,19 +889,19 @@
       "long_ratio": 0.002,
       "short_ratio": 0.998,
       "whale_count": 6,
-      "total_notional": 142718.66,
-      "long_notional": 229.48,
-      "short_notional": 142489.17
+      "total_notional": 140349.6,
+      "long_notional": 252.97,
+      "short_notional": 140096.63
     },
     {
       "coin": "MEME",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.21,
-      "short_ratio": 0.79,
+      "long_ratio": 0.209,
+      "short_ratio": 0.791,
       "whale_count": 6,
-      "total_notional": 139199.02,
-      "long_notional": 29208.5,
-      "short_notional": 109990.52
+      "total_notional": 138892.44,
+      "long_notional": 29021.07,
+      "short_notional": 109871.37
     },
     {
       "coin": "JTO",
@@ -879,49 +909,49 @@
       "long_ratio": 0.019,
       "short_ratio": 0.981,
       "whale_count": 5,
-      "total_notional": 134940.86,
+      "total_notional": 135552.49,
       "long_notional": 2510.45,
-      "short_notional": 132430.42
+      "short_notional": 133042.05
     },
     {
       "coin": "IO",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.093,
-      "short_ratio": 0.907,
+      "long_ratio": 0.101,
+      "short_ratio": 0.899,
       "whale_count": 4,
-      "total_notional": 134399.68,
-      "long_notional": 12543.94,
+      "total_notional": 135479.29,
+      "long_notional": 13623.55,
       "short_notional": 121855.74
     },
     {
       "coin": "CRV",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.16,
-      "short_ratio": 0.84,
+      "long_ratio": 0.163,
+      "short_ratio": 0.837,
       "whale_count": 6,
-      "total_notional": 128158.63,
-      "long_notional": 20527.23,
-      "short_notional": 107631.4
+      "total_notional": 128203.83,
+      "long_notional": 20872.65,
+      "short_notional": 107331.18
     },
     {
       "coin": "kSHIB",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.03,
-      "short_ratio": 0.97,
+      "long_ratio": 0.031,
+      "short_ratio": 0.969,
       "whale_count": 3,
-      "total_notional": 125362.45,
-      "long_notional": 3802.03,
+      "total_notional": 125480.61,
+      "long_notional": 3920.19,
       "short_notional": 121560.42
     },
     {
       "coin": "kBONK",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.006,
-      "short_ratio": 0.994,
+      "long_ratio": 0.002,
+      "short_ratio": 0.998,
       "whale_count": 5,
-      "total_notional": 120952.65,
-      "long_notional": 705.84,
-      "short_notional": 120246.82
+      "total_notional": 123132.63,
+      "long_notional": 191.09,
+      "short_notional": 122941.54
     },
     {
       "coin": "IOTA",
@@ -929,9 +959,9 @@
       "long_ratio": 0.006,
       "short_ratio": 0.994,
       "whale_count": 4,
-      "total_notional": 107320.89,
+      "total_notional": 107084.53,
       "long_notional": 653.19,
-      "short_notional": 106667.7
+      "short_notional": 106431.34
     },
     {
       "coin": "APT",
@@ -939,9 +969,9 @@
       "long_ratio": 0.002,
       "short_ratio": 0.998,
       "whale_count": 5,
-      "total_notional": 106894.21,
+      "total_notional": 105480.42,
       "long_notional": 253.12,
-      "short_notional": 106641.09
+      "short_notional": 105227.3
     },
     {
       "coin": "DOT",
@@ -949,49 +979,49 @@
       "long_ratio": 0.001,
       "short_ratio": 0.999,
       "whale_count": 5,
-      "total_notional": 106132.63,
+      "total_notional": 103751.8,
       "long_notional": 76.91,
-      "short_notional": 106055.72
+      "short_notional": 103674.89
     },
     {
       "coin": "BLUR",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.029,
-      "short_ratio": 0.971,
+      "long_ratio": 0.028,
+      "short_ratio": 0.972,
       "whale_count": 5,
-      "total_notional": 101735.93,
-      "long_notional": 2993.94,
-      "short_notional": 98741.99
+      "total_notional": 103505.16,
+      "long_notional": 2943.81,
+      "short_notional": 100561.35
     },
     {
       "coin": "JUP",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.252,
-      "short_ratio": 0.748,
-      "whale_count": 5,
-      "total_notional": 87867.01,
-      "long_notional": 22154.59,
-      "short_notional": 65712.42
+      "long_ratio": 0.241,
+      "short_ratio": 0.759,
+      "whale_count": 6,
+      "total_notional": 90418.6,
+      "long_notional": 21778.8,
+      "short_notional": 68639.8
     },
     {
       "coin": "LINEA",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.083,
-      "short_ratio": 0.917,
+      "long_ratio": 0.085,
+      "short_ratio": 0.915,
       "whale_count": 4,
-      "total_notional": 85668.9,
+      "total_notional": 84030.41,
       "long_notional": 7140.53,
-      "short_notional": 78528.37
+      "short_notional": 76889.88
     },
     {
       "coin": "PENGU",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.115,
-      "short_ratio": 0.885,
+      "long_ratio": 0.102,
+      "short_ratio": 0.898,
       "whale_count": 5,
-      "total_notional": 80444.53,
-      "long_notional": 9257.99,
-      "short_notional": 71186.53
+      "total_notional": 79403.82,
+      "long_notional": 8128.75,
+      "short_notional": 71275.08
     },
     {
       "coin": "INJ",
@@ -999,9 +1029,9 @@
       "long_ratio": 0.037,
       "short_ratio": 0.963,
       "whale_count": 7,
-      "total_notional": 73183.6,
+      "total_notional": 72772.4,
       "long_notional": 2726.84,
-      "short_notional": 70456.76
+      "short_notional": 70045.56
     },
     {
       "coin": "MEGA",
@@ -1009,19 +1039,19 @@
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 3,
-      "total_notional": 57631.03,
+      "total_notional": 58103.08,
       "long_notional": 0,
-      "short_notional": 57631.03
+      "short_notional": 58103.08
     },
     {
       "coin": "CFX",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.061,
-      "short_ratio": 0.939,
+      "long_ratio": 0.063,
+      "short_ratio": 0.937,
       "whale_count": 4,
-      "total_notional": 49796.64,
-      "long_notional": 3029.67,
-      "short_notional": 46766.96
+      "total_notional": 49754.04,
+      "long_notional": 3136.72,
+      "short_notional": 46617.33
     },
     {
       "coin": "ENS",
@@ -1036,22 +1066,32 @@
     {
       "coin": "AR",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.016,
-      "short_ratio": 0.984,
+      "long_ratio": 0.017,
+      "short_ratio": 0.983,
       "whale_count": 5,
-      "total_notional": 46455.46,
+      "total_notional": 44000.98,
       "long_notional": 754.9,
-      "short_notional": 45700.57
+      "short_notional": 43246.08
     },
     {
       "coin": "BIGTIME",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.055,
-      "short_ratio": 0.945,
+      "long_ratio": 0.056,
+      "short_ratio": 0.944,
       "whale_count": 3,
-      "total_notional": 44111.08,
+      "total_notional": 43219.4,
       "long_notional": 2406.25,
-      "short_notional": 41704.83
+      "short_notional": 40813.15
+    },
+    {
+      "coin": "TRB",
+      "signal": "BEARISH_DIVERGENCE",
+      "long_ratio": 0.089,
+      "short_ratio": 0.911,
+      "whale_count": 3,
+      "total_notional": 42634.61,
+      "long_notional": 3781.31,
+      "short_notional": 38853.3
     },
     {
       "coin": "ZETA",
@@ -1059,49 +1099,19 @@
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 4,
-      "total_notional": 43406.14,
+      "total_notional": 41448.2,
       "long_notional": 0,
-      "short_notional": 43406.14
-    },
-    {
-      "coin": "TRB",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.09,
-      "short_ratio": 0.91,
-      "whale_count": 3,
-      "total_notional": 42896.71,
-      "long_notional": 3860.3,
-      "short_notional": 39036.41
-    },
-    {
-      "coin": "TRX",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.035,
-      "short_ratio": 0.965,
-      "whale_count": 4,
-      "total_notional": 42655.2,
-      "long_notional": 1511.88,
-      "short_notional": 41143.32
+      "short_notional": 41448.2
     },
     {
       "coin": "DYDX",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.078,
-      "short_ratio": 0.922,
+      "long_ratio": 0.077,
+      "short_ratio": 0.923,
       "whale_count": 4,
-      "total_notional": 39521.12,
+      "total_notional": 39696.18,
       "long_notional": 3070.54,
-      "short_notional": 36450.57
-    },
-    {
-      "coin": "UMA",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.053,
-      "short_ratio": 0.947,
-      "whale_count": 3,
-      "total_notional": 35252.23,
-      "long_notional": 1875.08,
-      "short_notional": 33377.14
+      "short_notional": 36625.64
     },
     {
       "coin": "CC",
@@ -1109,9 +1119,19 @@
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 3,
-      "total_notional": 33215.21,
+      "total_notional": 36349.38,
       "long_notional": 0,
-      "short_notional": 33215.21
+      "short_notional": 36349.38
+    },
+    {
+      "coin": "UMA",
+      "signal": "BEARISH_DIVERGENCE",
+      "long_ratio": 0.052,
+      "short_ratio": 0.948,
+      "whale_count": 3,
+      "total_notional": 35802.48,
+      "long_notional": 1875.08,
+      "short_notional": 33927.4
     },
     {
       "coin": "YGG",
@@ -1124,14 +1144,14 @@
       "short_notional": 33091.57
     },
     {
-      "coin": "GALA",
+      "coin": "TRX",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.05,
-      "short_ratio": 0.95,
+      "long_ratio": 0.046,
+      "short_ratio": 0.954,
       "whale_count": 4,
-      "total_notional": 33090.72,
-      "long_notional": 1654.23,
-      "short_notional": 31436.49
+      "total_notional": 32992.13,
+      "long_notional": 1511.88,
+      "short_notional": 31480.25
     },
     {
       "coin": "PYTH",
@@ -1139,29 +1159,29 @@
       "long_ratio": 0.002,
       "short_ratio": 0.998,
       "whale_count": 3,
-      "total_notional": 32448.09,
+      "total_notional": 32566.29,
       "long_notional": 71.92,
-      "short_notional": 32376.17
+      "short_notional": 32494.37
+    },
+    {
+      "coin": "GALA",
+      "signal": "BEARISH_DIVERGENCE",
+      "long_ratio": 0.051,
+      "short_ratio": 0.949,
+      "whale_count": 4,
+      "total_notional": 32306.35,
+      "long_notional": 1654.23,
+      "short_notional": 30652.12
     },
     {
       "coin": "ETC",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.031,
-      "short_ratio": 0.969,
-      "whale_count": 4,
-      "total_notional": 31736.77,
-      "long_notional": 977.19,
-      "short_notional": 30759.58
-    },
-    {
-      "coin": "RSR",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.008,
-      "short_ratio": 0.992,
+      "long_ratio": 0.032,
+      "short_ratio": 0.968,
       "whale_count": 3,
-      "total_notional": 31405.7,
-      "long_notional": 259.2,
-      "short_notional": 31146.5
+      "total_notional": 30936.71,
+      "long_notional": 977.19,
+      "short_notional": 29959.52
     },
     {
       "coin": "GMX",
@@ -1174,44 +1194,54 @@
       "short_notional": 30776.89
     },
     {
+      "coin": "RSR",
+      "signal": "BEARISH_DIVERGENCE",
+      "long_ratio": 0.008,
+      "short_ratio": 0.992,
+      "whale_count": 3,
+      "total_notional": 30551.73,
+      "long_notional": 259.2,
+      "short_notional": 30292.53
+    },
+    {
       "coin": "DYM",
       "signal": "BEARISH_DIVERGENCE",
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 4,
-      "total_notional": 30218.76,
+      "total_notional": 30278.68,
       "long_notional": 0,
-      "short_notional": 30218.76
-    },
-    {
-      "coin": "PONS",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.178,
-      "short_ratio": 0.822,
-      "whale_count": 7,
-      "total_notional": 30178.93,
-      "long_notional": 5382.39,
-      "short_notional": 24796.55
+      "short_notional": 30278.68
     },
     {
       "coin": "WIF",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.02,
-      "short_ratio": 0.98,
+      "long_ratio": 0.018,
+      "short_ratio": 0.982,
       "whale_count": 5,
-      "total_notional": 29307.42,
-      "long_notional": 579.93,
-      "short_notional": 28727.49
+      "total_notional": 29754.2,
+      "long_notional": 531.09,
+      "short_notional": 29223.11
+    },
+    {
+      "coin": "PONS",
+      "signal": "BEARISH_DIVERGENCE",
+      "long_ratio": 0.186,
+      "short_ratio": 0.814,
+      "whale_count": 8,
+      "total_notional": 29534.21,
+      "long_notional": 5506.29,
+      "short_notional": 24027.92
     },
     {
       "coin": "PEOPLE",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.003,
-      "short_ratio": 0.997,
+      "long_ratio": 0.004,
+      "short_ratio": 0.996,
       "whale_count": 3,
-      "total_notional": 28708.26,
+      "total_notional": 28472.64,
       "long_notional": 99.66,
-      "short_notional": 28608.59
+      "short_notional": 28372.98
     },
     {
       "coin": "HMSTR",
@@ -1219,19 +1249,19 @@
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 3,
-      "total_notional": 27678.65,
+      "total_notional": 28196.1,
       "long_notional": 0,
-      "short_notional": 27678.65
+      "short_notional": 28196.1
     },
     {
-      "coin": "TURBO",
+      "coin": "NIL",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.0,
-      "short_ratio": 1.0,
-      "whale_count": 4,
-      "total_notional": 25623.61,
-      "long_notional": 0,
-      "short_notional": 25623.61
+      "long_ratio": 0.243,
+      "short_ratio": 0.757,
+      "whale_count": 6,
+      "total_notional": 25866.19,
+      "long_notional": 6275.54,
+      "short_notional": 19590.65
     },
     {
       "coin": "SPX",
@@ -1239,9 +1269,19 @@
       "long_ratio": 0.005,
       "short_ratio": 0.995,
       "whale_count": 5,
-      "total_notional": 24826.25,
+      "total_notional": 25075.66,
       "long_notional": 135.54,
-      "short_notional": 24690.71
+      "short_notional": 24940.13
+    },
+    {
+      "coin": "TURBO",
+      "signal": "BEARISH_DIVERGENCE",
+      "long_ratio": 0.0,
+      "short_ratio": 1.0,
+      "whale_count": 4,
+      "total_notional": 25025.68,
+      "long_notional": 0,
+      "short_notional": 25025.68
     },
     {
       "coin": "POPCAT",
@@ -1254,24 +1294,34 @@
       "short_notional": 18360.99
     },
     {
-      "coin": "NIL",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.266,
-      "short_ratio": 0.734,
-      "whale_count": 6,
-      "total_notional": 22918.6,
-      "long_notional": 6092.67,
-      "short_notional": 16825.93
-    },
-    {
       "coin": "STX",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.18,
-      "short_ratio": 0.82,
+      "long_ratio": 0.172,
+      "short_ratio": 0.828,
       "whale_count": 5,
-      "total_notional": 22398.86,
+      "total_notional": 23420.99,
       "long_notional": 4037.22,
-      "short_notional": 18361.64
+      "short_notional": 19383.77
+    },
+    {
+      "coin": "CAKE",
+      "signal": "BEARISH_DIVERGENCE",
+      "long_ratio": 0.031,
+      "short_ratio": 0.969,
+      "whale_count": 4,
+      "total_notional": 22459.01,
+      "long_notional": 690.71,
+      "short_notional": 21768.3
+    },
+    {
+      "coin": "MOVE",
+      "signal": "BEARISH_DIVERGENCE",
+      "long_ratio": 0.0,
+      "short_ratio": 1.0,
+      "whale_count": 3,
+      "total_notional": 22372.67,
+      "long_notional": 0.58,
+      "short_notional": 22372.09
     },
     {
       "coin": "ZEN",
@@ -1284,54 +1334,24 @@
       "short_notional": 21667.62
     },
     {
-      "coin": "CAKE",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.032,
-      "short_ratio": 0.968,
-      "whale_count": 4,
-      "total_notional": 21487.66,
-      "long_notional": 690.71,
-      "short_notional": 20796.95
-    },
-    {
       "coin": "BABY",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.0,
-      "short_ratio": 1.0,
+      "long_ratio": 0.004,
+      "short_ratio": 0.996,
       "whale_count": 4,
-      "total_notional": 21245.08,
-      "long_notional": 0,
-      "short_notional": 21245.08
+      "total_notional": 21196.88,
+      "long_notional": 85.02,
+      "short_notional": 21111.86
     },
     {
       "coin": "S",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.206,
-      "short_ratio": 0.794,
+      "long_ratio": 0.201,
+      "short_ratio": 0.799,
       "whale_count": 5,
-      "total_notional": 21183.16,
-      "long_notional": 4360.02,
+      "total_notional": 21058.7,
+      "long_notional": 4235.56,
       "short_notional": 16823.14
-    },
-    {
-      "coin": "MOVE",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.0,
-      "short_ratio": 1.0,
-      "whale_count": 3,
-      "total_notional": 21085.65,
-      "long_notional": 0.58,
-      "short_notional": 21085.07
-    },
-    {
-      "coin": "BOME",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.0,
-      "short_ratio": 1.0,
-      "whale_count": 3,
-      "total_notional": 20418.11,
-      "long_notional": 0.76,
-      "short_notional": 20417.34
     },
     {
       "coin": "ZORA",
@@ -1339,39 +1359,39 @@
       "long_ratio": 0.005,
       "short_ratio": 0.995,
       "whale_count": 4,
-      "total_notional": 19230.64,
+      "total_notional": 20128.99,
       "long_notional": 96.23,
-      "short_notional": 19134.41
+      "short_notional": 20032.76
     },
     {
-      "coin": "SYRUP",
+      "coin": "BOME",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.218,
-      "short_ratio": 0.782,
-      "whale_count": 4,
-      "total_notional": 18403.11,
-      "long_notional": 4010.61,
-      "short_notional": 14392.51
+      "long_ratio": 0.0,
+      "short_ratio": 1.0,
+      "whale_count": 3,
+      "total_notional": 19952.82,
+      "long_notional": 0.76,
+      "short_notional": 19952.06
     },
     {
       "coin": "SAND",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.163,
-      "short_ratio": 0.837,
+      "long_ratio": 0.162,
+      "short_ratio": 0.838,
       "whale_count": 4,
-      "total_notional": 18246.51,
-      "long_notional": 2980.56,
-      "short_notional": 15265.95
+      "total_notional": 18797.73,
+      "long_notional": 3041.99,
+      "short_notional": 15755.73
     },
     {
       "coin": "DASH",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.024,
-      "short_ratio": 0.976,
+      "long_ratio": 0.026,
+      "short_ratio": 0.974,
       "whale_count": 5,
-      "total_notional": 17392.21,
+      "total_notional": 16481.24,
       "long_notional": 421.85,
-      "short_notional": 16970.36
+      "short_notional": 16059.39
     },
     {
       "coin": "ICP",
@@ -1379,9 +1399,9 @@
       "long_ratio": 0.001,
       "short_ratio": 0.999,
       "whale_count": 4,
-      "total_notional": 16761.55,
+      "total_notional": 16272.85,
       "long_notional": 9.88,
-      "short_notional": 16751.67
+      "short_notional": 16262.97
     },
     {
       "coin": "BRETT",
@@ -1389,9 +1409,19 @@
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 3,
-      "total_notional": 16354.96,
+      "total_notional": 16199.02,
       "long_notional": 1.13,
-      "short_notional": 16353.83
+      "short_notional": 16197.9
+    },
+    {
+      "coin": "SYRUP",
+      "signal": "BEARISH_DIVERGENCE",
+      "long_ratio": 0.254,
+      "short_ratio": 0.746,
+      "whale_count": 4,
+      "total_notional": 15817.18,
+      "long_notional": 4010.61,
+      "short_notional": 11806.57
     },
     {
       "coin": "HEMI",
@@ -1416,11 +1446,11 @@
     {
       "coin": "0G",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.054,
-      "short_ratio": 0.946,
+      "long_ratio": 0.043,
+      "short_ratio": 0.957,
       "whale_count": 4,
-      "total_notional": 13595.75,
-      "long_notional": 735.9,
+      "total_notional": 13434.99,
+      "long_notional": 575.14,
       "short_notional": 12859.85
     },
     {
@@ -1429,19 +1459,19 @@
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 4,
-      "total_notional": 13415.87,
+      "total_notional": 13329.54,
       "long_notional": 0,
-      "short_notional": 13415.87
+      "short_notional": 13329.54
     },
     {
       "coin": "RESOLV",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.024,
-      "short_ratio": 0.976,
+      "long_ratio": 0.0,
+      "short_ratio": 1.0,
       "whale_count": 6,
-      "total_notional": 12228.78,
-      "long_notional": 299.28,
-      "short_notional": 11929.49
+      "total_notional": 11989.23,
+      "long_notional": 0,
+      "short_notional": 11989.23
     },
     {
       "coin": "GAS",
@@ -1456,12 +1486,12 @@
     {
       "coin": "KAS",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.01,
-      "short_ratio": 0.99,
+      "long_ratio": 0.009,
+      "short_ratio": 0.991,
       "whale_count": 3,
-      "total_notional": 8381.1,
+      "total_notional": 9309.52,
       "long_notional": 80.26,
-      "short_notional": 8300.84
+      "short_notional": 9229.26
     },
     {
       "coin": "MOODENG",
@@ -1479,9 +1509,9 @@
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 4,
-      "total_notional": 7713.41,
+      "total_notional": 7228.63,
       "long_notional": 0,
-      "short_notional": 7713.41
+      "short_notional": 7228.63
     },
     {
       "coin": "kNEIRO",
@@ -1494,34 +1524,34 @@
       "short_notional": 4021.21
     },
     {
+      "coin": "COMP",
+      "signal": "BEARISH_DIVERGENCE",
+      "long_ratio": 0.046,
+      "short_ratio": 0.954,
+      "whale_count": 4,
+      "total_notional": 3805.51,
+      "long_notional": 176.92,
+      "short_notional": 3628.59
+    },
+    {
       "coin": "SNX",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.016,
-      "short_ratio": 0.984,
+      "long_ratio": 0.053,
+      "short_ratio": 0.947,
       "whale_count": 3,
-      "total_notional": 3261.02,
-      "long_notional": 50.93,
+      "total_notional": 3391.11,
+      "long_notional": 181.02,
       "short_notional": 3210.09
     },
     {
       "coin": "WCT",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.066,
-      "short_ratio": 0.934,
+      "long_ratio": 0.0,
+      "short_ratio": 1.0,
       "whale_count": 3,
-      "total_notional": 2825.66,
-      "long_notional": 187.19,
-      "short_notional": 2638.47
-    },
-    {
-      "coin": "COMP",
-      "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.175,
-      "short_ratio": 0.825,
-      "whale_count": 4,
-      "total_notional": 2225.95,
-      "long_notional": 389.14,
-      "short_notional": 1836.81
+      "total_notional": 2676.95,
+      "long_notional": 0,
+      "short_notional": 2676.95
     },
     {
       "coin": "STABLE",
@@ -1536,112 +1566,112 @@
     {
       "coin": "SAGA",
       "signal": "BEARISH_DIVERGENCE",
-      "long_ratio": 0.0,
-      "short_ratio": 1.0,
+      "long_ratio": 0.135,
+      "short_ratio": 0.865,
       "whale_count": 4,
-      "total_notional": 1795.08,
-      "long_notional": 0,
-      "short_notional": 1795.08
-    },
-    {
-      "coin": "BTC",
-      "signal": "NEUTRAL",
-      "long_ratio": 0.687,
-      "short_ratio": 0.313,
-      "whale_count": 79,
-      "total_notional": 27917640.36,
-      "long_notional": 19174030.13,
-      "short_notional": 8743610.24
+      "total_notional": 2035.07,
+      "long_notional": 274.67,
+      "short_notional": 1760.39
     },
     {
       "coin": "ZEC",
       "signal": "NEUTRAL",
-      "long_ratio": 0.681,
-      "short_ratio": 0.319,
+      "long_ratio": 0.685,
+      "short_ratio": 0.315,
       "whale_count": 20,
-      "total_notional": 1973713.96,
-      "long_notional": 1344682.31,
-      "short_notional": 629031.65
+      "total_notional": 2923446.73,
+      "long_notional": 2003394.26,
+      "short_notional": 920052.47
     },
     {
       "coin": "PAXG",
       "signal": "NEUTRAL",
-      "long_ratio": 0.443,
-      "short_ratio": 0.557,
+      "long_ratio": 0.447,
+      "short_ratio": 0.553,
       "whale_count": 7,
-      "total_notional": 1214030.97,
-      "long_notional": 537636.43,
-      "short_notional": 676394.54
-    },
-    {
-      "coin": "kPEPE",
-      "signal": "NEUTRAL",
-      "long_ratio": 0.407,
-      "short_ratio": 0.593,
-      "whale_count": 12,
-      "total_notional": 650671.55,
-      "long_notional": 264901.8,
-      "short_notional": 385769.75
+      "total_notional": 1210153.22,
+      "long_notional": 541493.13,
+      "short_notional": 668660.09
     },
     {
       "coin": "DOGE",
       "signal": "NEUTRAL",
-      "long_ratio": 0.651,
-      "short_ratio": 0.349,
+      "long_ratio": 0.646,
+      "short_ratio": 0.354,
       "whale_count": 12,
-      "total_notional": 647901.34,
-      "long_notional": 421626.89,
-      "short_notional": 226274.44
+      "total_notional": 638325.52,
+      "long_notional": 412508.6,
+      "short_notional": 225816.92
+    },
+    {
+      "coin": "kPEPE",
+      "signal": "NEUTRAL",
+      "long_ratio": 0.427,
+      "short_ratio": 0.573,
+      "whale_count": 12,
+      "total_notional": 623477.33,
+      "long_notional": 265942.33,
+      "short_notional": 357535.0
     },
     {
       "coin": "UNI",
       "signal": "NEUTRAL",
-      "long_ratio": 0.317,
-      "short_ratio": 0.683,
+      "long_ratio": 0.327,
+      "short_ratio": 0.673,
+      "whale_count": 9,
+      "total_notional": 619930.34,
+      "long_notional": 202938.33,
+      "short_notional": 416992.01
+    },
+    {
+      "coin": "WLFI",
+      "signal": "NEUTRAL",
+      "long_ratio": 0.314,
+      "short_ratio": 0.686,
       "whale_count": 8,
-      "total_notional": 621876.55,
-      "long_notional": 197392.72,
-      "short_notional": 424483.83
+      "total_notional": 477622.27,
+      "long_notional": 149990.22,
+      "short_notional": 327632.05
     },
     {
       "coin": "GRASS",
       "signal": "NEUTRAL",
-      "long_ratio": 0.553,
-      "short_ratio": 0.447,
-      "whale_count": 8,
-      "total_notional": 324250.33,
-      "long_notional": 179207.17,
-      "short_notional": 145043.16
+      "long_ratio": 0.524,
+      "short_ratio": 0.476,
+      "whale_count": 7,
+      "total_notional": 323191.68,
+      "long_notional": 169399.05,
+      "short_notional": 153792.63
     },
     {
       "coin": "ASTER",
       "signal": "NEUTRAL",
-      "long_ratio": 0.636,
-      "short_ratio": 0.364,
+      "long_ratio": 0.65,
+      "short_ratio": 0.35,
       "whale_count": 7,
-      "total_notional": 211110.25,
-      "long_notional": 134238.77,
-      "short_notional": 76871.48
+      "total_notional": 205601.21,
+      "long_notional": 133735.7,
+      "short_notional": 71865.51
     },
     {
       "coin": "LINK",
       "signal": "NEUTRAL",
-      "long_ratio": 0.363,
-      "short_ratio": 0.637,
+      "long_ratio": 0.379,
+      "short_ratio": 0.621,
       "whale_count": 12,
-      "total_notional": 201748.82,
-      "long_notional": 73255.69,
-      "short_notional": 128493.13
+      "total_notional": 197614.17,
+      "long_notional": 74800.55,
+      "short_notional": 122813.62
     },
     {
       "coin": "VVV",
       "signal": "NEUTRAL",
-      "long_ratio": 0.461,
-      "short_ratio": 0.539,
-      "whale_count": 12,
-      "total_notional": 135665.15,
-      "long_notional": 62569.18,
-      "short_notional": 73095.97
+      "long_ratio": 0.613,
+      "short_ratio": 0.387,
+      "whale_count": 13,
+      "total_notional": 195840.12,
+      "long_notional": 120029.62,
+      "short_notional": 75810.5
     },
     {
       "coin": "STBL",
@@ -1649,49 +1679,39 @@
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 2,
-      "total_notional": 134600.52,
+      "total_notional": 135999.16,
       "long_notional": 0,
-      "short_notional": 134600.52
+      "short_notional": 135999.16
     },
     {
       "coin": "AERO",
       "signal": "NEUTRAL",
-      "long_ratio": 0.32,
-      "short_ratio": 0.68,
+      "long_ratio": 0.311,
+      "short_ratio": 0.689,
       "whale_count": 7,
-      "total_notional": 95736.1,
-      "long_notional": 30592.78,
-      "short_notional": 65143.33
-    },
-    {
-      "coin": "USELESS",
-      "signal": "NEUTRAL",
-      "long_ratio": 0.687,
-      "short_ratio": 0.313,
-      "whale_count": 8,
-      "total_notional": 66740.54,
-      "long_notional": 45836.55,
-      "short_notional": 20903.99
+      "total_notional": 97882.93,
+      "long_notional": 30417.4,
+      "short_notional": 67465.53
     },
     {
       "coin": "IMX",
       "signal": "NEUTRAL",
-      "long_ratio": 0.356,
-      "short_ratio": 0.644,
+      "long_ratio": 0.355,
+      "short_ratio": 0.645,
       "whale_count": 4,
-      "total_notional": 54145.35,
-      "long_notional": 19260.71,
-      "short_notional": 34884.64
+      "total_notional": 54162.33,
+      "long_notional": 19243.6,
+      "short_notional": 34918.73
     },
     {
       "coin": "RUNE",
       "signal": "NEUTRAL",
-      "long_ratio": 0.682,
-      "short_ratio": 0.318,
+      "long_ratio": 0.683,
+      "short_ratio": 0.317,
       "whale_count": 3,
-      "total_notional": 53314.55,
+      "total_notional": 53301.75,
       "long_notional": 36384.01,
-      "short_notional": 16930.55
+      "short_notional": 16917.74
     },
     {
       "coin": "APEX",
@@ -1699,49 +1719,39 @@
       "long_ratio": 1.0,
       "short_ratio": 0.0,
       "whale_count": 2,
-      "total_notional": 40441.06,
-      "long_notional": 40441.06,
+      "total_notional": 40806.65,
+      "long_notional": 40806.65,
       "short_notional": 0
     },
     {
       "coin": "HBAR",
       "signal": "NEUTRAL",
-      "long_ratio": 0.336,
-      "short_ratio": 0.664,
-      "whale_count": 4,
-      "total_notional": 38756.01,
-      "long_notional": 13038.89,
-      "short_notional": 25717.12
+      "long_ratio": 0.328,
+      "short_ratio": 0.672,
+      "whale_count": 5,
+      "total_notional": 39726.35,
+      "long_notional": 13033.22,
+      "short_notional": 26693.13
     },
     {
       "coin": "ANIME",
       "signal": "NEUTRAL",
-      "long_ratio": 0.339,
-      "short_ratio": 0.661,
+      "long_ratio": 0.351,
+      "short_ratio": 0.649,
       "whale_count": 5,
-      "total_notional": 33656.55,
-      "long_notional": 11396.84,
-      "short_notional": 22259.71
+      "total_notional": 34196.29,
+      "long_notional": 12016.42,
+      "short_notional": 22179.86
     },
     {
       "coin": "VIRTUAL",
       "signal": "NEUTRAL",
-      "long_ratio": 0.577,
-      "short_ratio": 0.423,
+      "long_ratio": 0.581,
+      "short_ratio": 0.419,
       "whale_count": 6,
-      "total_notional": 29719.94,
-      "long_notional": 17156.88,
+      "total_notional": 29975.97,
+      "long_notional": 17412.91,
       "short_notional": 12563.06
-    },
-    {
-      "coin": "INIT",
-      "signal": "NEUTRAL",
-      "long_ratio": 0.434,
-      "short_ratio": 0.566,
-      "whale_count": 7,
-      "total_notional": 29045.72,
-      "long_notional": 12617.06,
-      "short_notional": 16428.66
     },
     {
       "coin": "USUAL",
@@ -1754,14 +1764,14 @@
       "short_notional": 236.17
     },
     {
-      "coin": "FET",
+      "coin": "AXS",
       "signal": "NEUTRAL",
-      "long_ratio": 0.634,
-      "short_ratio": 0.366,
-      "whale_count": 6,
-      "total_notional": 27379.9,
-      "long_notional": 17353.37,
-      "short_notional": 10026.53
+      "long_ratio": 0.0,
+      "short_ratio": 1.0,
+      "whale_count": 2,
+      "total_notional": 27152.76,
+      "long_notional": 3.04,
+      "short_notional": 27149.73
     },
     {
       "coin": "CELO",
@@ -1769,28 +1779,18 @@
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 2,
-      "total_notional": 27123.27,
+      "total_notional": 26419.21,
       "long_notional": 0,
-      "short_notional": 27123.27
-    },
-    {
-      "coin": "AXS",
-      "signal": "NEUTRAL",
-      "long_ratio": 0.0,
-      "short_ratio": 1.0,
-      "whale_count": 2,
-      "total_notional": 26361.81,
-      "long_notional": 3.04,
-      "short_notional": 26358.77
+      "short_notional": 26419.21
     },
     {
       "coin": "XAI",
       "signal": "NEUTRAL",
-      "long_ratio": 0.011,
-      "short_ratio": 0.989,
+      "long_ratio": 0.016,
+      "short_ratio": 0.984,
       "whale_count": 2,
-      "total_notional": 24209.82,
-      "long_notional": 257.64,
+      "total_notional": 24335.44,
+      "long_notional": 383.26,
       "short_notional": 23952.18
     },
     {
@@ -1806,12 +1806,12 @@
     {
       "coin": "BANANA",
       "signal": "NEUTRAL",
-      "long_ratio": 0.007,
-      "short_ratio": 0.993,
+      "long_ratio": 0.002,
+      "short_ratio": 0.998,
       "whale_count": 2,
-      "total_notional": 18235.3,
-      "long_notional": 125.37,
-      "short_notional": 18109.93
+      "total_notional": 18410.19,
+      "long_notional": 35.65,
+      "short_notional": 18374.54
     },
     {
       "coin": "NXPC",
@@ -1826,22 +1826,12 @@
     {
       "coin": "MANTA",
       "signal": "NEUTRAL",
-      "long_ratio": 0.994,
-      "short_ratio": 0.006,
+      "long_ratio": 0.999,
+      "short_ratio": 0.001,
       "whale_count": 2,
-      "total_notional": 16737.09,
+      "total_notional": 16656.18,
       "long_notional": 16631.22,
-      "short_notional": 105.87
-    },
-    {
-      "coin": "kLUNC",
-      "signal": "NEUTRAL",
-      "long_ratio": 0.564,
-      "short_ratio": 0.436,
-      "whale_count": 3,
-      "total_notional": 16317.6,
-      "long_notional": 9207.27,
-      "short_notional": 7110.33
+      "short_notional": 24.97
     },
     {
       "coin": "REZ",
@@ -1854,24 +1844,34 @@
       "short_notional": 5418.79
     },
     {
+      "coin": "kLUNC",
+      "signal": "NEUTRAL",
+      "long_ratio": 0.55,
+      "short_ratio": 0.45,
+      "whale_count": 3,
+      "total_notional": 15842.0,
+      "long_notional": 8719.32,
+      "short_notional": 7122.69
+    },
+    {
       "coin": "RENDER",
       "signal": "NEUTRAL",
-      "long_ratio": 0.407,
-      "short_ratio": 0.593,
+      "long_ratio": 0.408,
+      "short_ratio": 0.592,
       "whale_count": 6,
-      "total_notional": 14846.24,
-      "long_notional": 6036.46,
+      "total_notional": 14871.81,
+      "long_notional": 6062.04,
       "short_notional": 8809.77
     },
     {
       "coin": "GRIFFAIN",
       "signal": "NEUTRAL",
-      "long_ratio": 1.0,
-      "short_ratio": 0.0,
-      "whale_count": 1,
-      "total_notional": 3287.78,
+      "long_ratio": 0.997,
+      "short_ratio": 0.003,
+      "whale_count": 2,
+      "total_notional": 3296.75,
       "long_notional": 3287.78,
-      "short_notional": 0
+      "short_notional": 8.97
     },
     {
       "coin": "SUPER",
@@ -1879,9 +1879,9 @@
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 1,
-      "total_notional": 2939.69,
+      "total_notional": 3245.23,
       "long_notional": 0,
-      "short_notional": 2939.69
+      "short_notional": 3245.23
     },
     {
       "coin": "POLYX",
@@ -1906,12 +1906,12 @@
     {
       "coin": "GOAT",
       "signal": "NEUTRAL",
-      "long_ratio": 1.0,
-      "short_ratio": 0.0,
+      "long_ratio": 0.952,
+      "short_ratio": 0.048,
       "whale_count": 2,
-      "total_notional": 216.49,
-      "long_notional": 216.49,
-      "short_notional": 0
+      "total_notional": 182.08,
+      "long_notional": 173.34,
+      "short_notional": 8.74
     },
     {
       "coin": "XTEN",
@@ -1919,9 +1919,9 @@
       "long_ratio": 0.0,
       "short_ratio": 1.0,
       "whale_count": 1,
-      "total_notional": 51.77,
+      "total_notional": 28.56,
       "long_notional": 0,
-      "short_notional": 51.77
+      "short_notional": 28.56
     },
     {
       "coin": "TNSR",
